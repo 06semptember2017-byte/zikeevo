@@ -1,0 +1,608 @@
+{
+  "houses": [
+    {
+      "id": "house_18",
+      "number": "18",
+      "name": "Дом № 18 — Родовой дом Королёвых",
+      "familyBranch": "Королёвы",
+      "type": "house",
+      "lat": 54.1483,
+      "lng": 38.9598,
+      "builtPeriod": "Начало XX века",
+      "description": "Родовой дом семьи Королёвых, расположенный рядом с часовней № 16. Здесь жили Василий Сергеевич и Анна Ивановна Королёвы, выросла их дочь Любовь Васильевна."
+    },
+    {
+      "id": "house_16",
+      "number": "16",
+      "name": "Часовня № 16",
+      "familyBranch": "Духовный памятник",
+      "type": "chapel",
+      "lat": 54.1476,
+      "lng": 38.9589,
+      "builtPeriod": "XX век",
+      "description": "Знаменитая на всю округу миниатюрная, очень уютная кирпичная часовенка Зикеева, пережившая многие исторические катаклизмы XX века."
+    },
+    {
+      "id": "house_lvovy",
+      "number": "Л",
+      "name": "Дом Львовых",
+      "familyBranch": "Львовы и Иудины",
+      "type": "house",
+      "lat": 54.1489,
+      "lng": 38.9605,
+      "builtPeriod": "Начало XX века",
+      "description": "Родовая усадьба Львовых. У этого дома в 1960 году была сделана знаменитая групповая фотография зикеевцев."
+    },
+    {
+      "id": "house_15",
+      "number": "15",
+      "name": "Дом № 15 — Дом Русаковых",
+      "familyBranch": "Русаковы",
+      "type": "house",
+      "lat": 54.1485,
+      "lng": 38.9607,
+      "builtPeriod": "XX век",
+      "description": "Усадьба непрямой родственной ветви Русаковых (пример заполнения ветви, которую можно свободно дополнять)."
+    },
+    {
+      "id": "house_17",
+      "number": "17",
+      "name": "Дом № 17",
+      "familyBranch": "Улица Зикеева",
+      "type": "house",
+      "lat": 54.1492,
+      "lng": 38.9612,
+      "builtPeriod": "XX век",
+      "description": "Усадьба по восточной стороне деревенской улицы."
+    },
+    {
+      "id": "house_19",
+      "number": "19",
+      "name": "Дом № 19",
+      "familyBranch": "Улица Зикеева",
+      "type": "house",
+      "lat": 54.1501,
+      "lng": 38.962,
+      "builtPeriod": "XX век",
+      "description": "Усадьба в северо-восточной части деревни Зикеево."
+    },
+    {
+      "id": "house_12",
+      "number": "12",
+      "name": "Дом № 12",
+      "familyBranch": "Улица Зикеева",
+      "type": "house",
+      "lat": 54.1466,
+      "lng": 38.9577,
+      "builtPeriod": "XX век",
+      "description": "Усадьба в юго-западной части улицы."
+    },
+    {
+      "id": "house_9",
+      "number": "9",
+      "name": "Дом № 9",
+      "familyBranch": "Улица Зикеева",
+      "type": "house",
+      "lat": 54.1459,
+      "lng": 38.957,
+      "builtPeriod": "XX век",
+      "description": "Усадьба на южной окраине деревни."
+    },
+    {
+      "id": "kolkhoz",
+      "number": "К",
+      "name": "Колхоз «Парижская коммуна»",
+      "familyBranch": "Историческое место",
+      "type": "historic",
+      "lat": 54.1496,
+      "lng": 38.9579,
+      "builtPeriod": "1930-е годы",
+      "description": "Довоенный колхоз деревни Зикеево: свинарники, телятники, собственная мельница и склад."
+    }
+  ],
+  "people": [
+    {
+      "id": "vasiliy_lvov",
+      "name": "Львов Василий",
+      "maidenName": "",
+      "gender": "m",
+      "category": "resident",
+      "birthYear": null,
+      "birthDateFact": "кон. XIX в.",
+      "birthDateDoc": "",
+      "deathYear": null,
+      "description": "Отец Ивана Васильевича и Фёдора Васильевича Львовых. Основатель задокументированной ветви Львовых в Зикееве.",
+      "currentLocation": null,
+      "houseIds": [
+        "house_lvovy"
+      ],
+      "fatherId": null,
+      "motherId": null,
+      "spouseIds": [],
+      "mainPhoto": "photos/lvov_vasiliy.jpg",
+      "gallery": []
+    },
+    {
+      "id": "ivan_lvov",
+      "name": "Львов Иван Васильевич",
+      "maidenName": "",
+      "gender": "m",
+      "category": "resident",
+      "birthYear": null,
+      "birthDateFact": "",
+      "birthDateDoc": "",
+      "deathYear": null,
+      "description": "Отец Анны Ивановны Королёвой (в дев. Львовой), родной брат Фёдора Васильевича Львова.",
+      "currentLocation": null,
+      "houseIds": [
+        "house_lvovy"
+      ],
+      "fatherId": "vasiliy_lvov",
+      "motherId": null,
+      "spouseIds": [],
+      "mainPhoto": "photos/lvov_ivan.jpg",
+      "gallery": []
+    },
+    {
+      "id": "fedor_lvov",
+      "name": "Львов Фёдор Васильевич",
+      "maidenName": "",
+      "gender": "m",
+      "category": "resident",
+      "birthYear": null,
+      "birthDateFact": "",
+      "birthDateDoc": "",
+      "deathYear": null,
+      "description": "Брат Ивана Васильевича Львова, муж Клавдии Львовой, отец Любови Фёдоровны Иудиной. Хозяин дома Львовых, у которого сделан снимок 1960 года.",
+      "currentLocation": null,
+      "houseIds": [
+        "house_lvovy"
+      ],
+      "fatherId": "vasiliy_lvov",
+      "motherId": null,
+      "spouseIds": [
+        "klavdia_lvova"
+      ],
+      "mainPhoto": "photos/lvov_fedor.jpg",
+      "gallery": []
+    },
+    {
+      "id": "klavdia_lvova",
+      "name": "Львова Клавдия",
+      "maidenName": "",
+      "gender": "f",
+      "category": "resident",
+      "birthYear": null,
+      "birthDateFact": "",
+      "birthDateDoc": "",
+      "deathYear": null,
+      "description": "Супруга Фёдора Васильевича Львова, мать Любови Фёдоровны Иудиной.",
+      "currentLocation": null,
+      "houseIds": [
+        "house_lvovy"
+      ],
+      "fatherId": null,
+      "motherId": null,
+      "spouseIds": [
+        "fedor_lvov"
+      ],
+      "mainPhoto": "photos/lvova_klavdia.jpg",
+      "gallery": []
+    },
+    {
+      "id": "vasiliy_korolev",
+      "name": "Королёв Василий Сергеевич",
+      "maidenName": "",
+      "gender": "m",
+      "category": "resident",
+      "birthYear": 1913,
+      "birthDateFact": "июль 1913",
+      "birthDateDoc": "02.08.1913",
+      "deathYear": null,
+      "description": "Глава семьи Королёвых в доме № 18, супруг Анны Ивановны Королёвой (Львовой), отец Любови Васильевны. Родился в июле 1913 года, а по документам записан 2 августа 1913-го — в старые времена дату ставили по дню оформления записи.",
+      "currentLocation": null,
+      "houseIds": [
+        "house_18"
+      ],
+      "fatherId": null,
+      "motherId": null,
+      "spouseIds": [
+        "anna_koroleva"
+      ],
+      "mainPhoto": "photos/korolev_vasiliy.jpg",
+      "gallery": []
+    },
+    {
+      "id": "anna_koroleva",
+      "name": "Королёва Анна Ивановна",
+      "maidenName": "Львова",
+      "gender": "f",
+      "category": "resident",
+      "birthYear": null,
+      "birthDateFact": "",
+      "birthDateDoc": "",
+      "deathYear": null,
+      "description": "Дочь Ивана Васильевича Львова, супруга Василия Сергеевича Королёва, мать Любови Васильевны. Соединила браком роды Львовых и Королёвых.",
+      "currentLocation": null,
+      "houseIds": [
+        "house_lvovy",
+        "house_18"
+      ],
+      "fatherId": "ivan_lvov",
+      "motherId": null,
+      "spouseIds": [
+        "vasiliy_korolev"
+      ],
+      "mainPhoto": "photos/koroleva_anna.jpg",
+      "gallery": []
+    },
+    {
+      "id": "lyubov_koroleva",
+      "name": "Королёва Любовь Васильевна",
+      "maidenName": "",
+      "gender": "f",
+      "category": "resident",
+      "birthYear": 1952,
+      "birthDateFact": "30.09.1952",
+      "birthDateDoc": "20.10.1952",
+      "deathYear": null,
+      "description": "Дочь Василия Сергеевича и Анны Ивановны Королёвых, мать Дениса Королёва. Родилась 30 сентября 1952 года, а в свидетельстве о рождении записано 20 октября 1952 года — когда внесли запись, ту дату и оформили.",
+      "currentLocation": null,
+      "houseIds": [
+        "house_18"
+      ],
+      "fatherId": "vasiliy_korolev",
+      "motherId": "anna_koroleva",
+      "spouseIds": [],
+      "mainPhoto": "photos/koroleva_lyubov.jpg",
+      "gallery": []
+    },
+    {
+      "id": "denis_korolev",
+      "name": "Королёв Денис",
+      "maidenName": "",
+      "gender": "m",
+      "category": "resident",
+      "birthYear": null,
+      "birthDateFact": "",
+      "birthDateDoc": "",
+      "deathYear": null,
+      "description": "Сын Любови Васильевны Королёвой, внук Василия Сергеевича и Анны Ивановны Королёвых.",
+      "currentLocation": null,
+      "houseIds": [
+        "house_18"
+      ],
+      "fatherId": null,
+      "motherId": "lyubov_koroleva",
+      "spouseIds": [],
+      "mainPhoto": "photos/korolev_denis.jpg",
+      "gallery": []
+    },
+    {
+      "id": "lyubov_iudina",
+      "name": "Иудина Любовь Фёдоровна",
+      "maidenName": "Львова",
+      "gender": "f",
+      "category": "resident",
+      "birthYear": null,
+      "birthDateFact": "",
+      "birthDateDoc": "",
+      "deathYear": null,
+      "description": "Дочь Фёдора Васильевича и Клавдии Львовых, супруга Бориса Иудина, мать Владимира Иудина.",
+      "currentLocation": null,
+      "houseIds": [
+        "house_lvovy"
+      ],
+      "fatherId": "fedor_lvov",
+      "motherId": "klavdia_lvova",
+      "spouseIds": [
+        "boris_iudin"
+      ],
+      "mainPhoto": "photos/iudina_lyubov.jpg",
+      "gallery": []
+    },
+    {
+      "id": "boris_iudin",
+      "name": "Иудин Борис",
+      "maidenName": "",
+      "gender": "m",
+      "category": "relative_outside",
+      "birthYear": null,
+      "birthDateFact": "",
+      "birthDateDoc": "",
+      "deathYear": null,
+      "description": "Супруг Любови Фёдоровны Иудиной (Львовой), отец Владимира Иудина. Вошёл в род через брак.",
+      "currentLocation": null,
+      "houseIds": [
+        "house_lvovy"
+      ],
+      "fatherId": null,
+      "motherId": null,
+      "spouseIds": [
+        "lyubov_iudina"
+      ],
+      "mainPhoto": "photos/iudin_boris.jpg",
+      "gallery": []
+    },
+    {
+      "id": "vladimir_iudin",
+      "name": "Иудин Владимир Борисович",
+      "maidenName": "",
+      "gender": "m",
+      "category": "resident",
+      "birthYear": 1959,
+      "birthDateFact": "ок. 1959",
+      "birthDateDoc": "",
+      "deathYear": null,
+      "description": "Сын Любови Фёдоровны и Бориса Иудиных. На фотографии 1960 года запечатлён малышом на руках.",
+      "currentLocation": null,
+      "houseIds": [
+        "house_lvovy"
+      ],
+      "fatherId": "boris_iudin",
+      "motherId": "lyubov_iudina",
+      "spouseIds": [
+        "rusakov_branch"
+      ],
+      "mainPhoto": "photos/iudin_vladimir.jpg",
+      "gallery": []
+    },
+    {
+      "id": "rusakov_branch",
+      "name": "Русакова (ветвь дома № 15)",
+      "maidenName": "Русакова",
+      "gender": "f",
+      "category": "resident",
+      "birthYear": null,
+      "birthDateFact": "",
+      "birthDateDoc": "",
+      "deathYear": null,
+      "description": "Пример заполнения непрямой родственной ветви Русаковых (дом № 15). Вы можете отредактировать имя, даты и связи под реальные семейные данные.",
+      "currentLocation": null,
+      "houseIds": [
+        "house_15"
+      ],
+      "fatherId": null,
+      "motherId": null,
+      "spouseIds": [
+        "vladimir_iudin"
+      ],
+      "mainPhoto": "photos/rusakova_15.jpg",
+      "gallery": []
+    },
+    {
+      "id": "anatoliy_neighbor",
+      "name": "Анатолий (сосед Королёвых)",
+      "maidenName": "",
+      "gender": "m",
+      "category": "resident",
+      "birthYear": null,
+      "birthDateFact": "",
+      "birthDateDoc": "",
+      "deathYear": null,
+      "description": "Сосед семьи Королёвых, запечатлён вместе с супругой Раисой в верхнем ряду на снимке 1960 года у дома Львовых.",
+      "currentLocation": null,
+      "houseIds": [],
+      "fatherId": null,
+      "motherId": null,
+      "spouseIds": [
+        "raisa_neighbor"
+      ],
+      "mainPhoto": "photos/neighbor_anatoliy.jpg",
+      "gallery": []
+    },
+    {
+      "id": "raisa_neighbor",
+      "name": "Раиса (соседка Королёвых)",
+      "maidenName": "",
+      "gender": "f",
+      "category": "resident",
+      "birthYear": null,
+      "birthDateFact": "",
+      "birthDateDoc": "",
+      "deathYear": null,
+      "description": "Супруга Анатолия, соседка семьи Королёвых. Запечатлена на снимке 1960 года у дома Львовых.",
+      "currentLocation": null,
+      "houseIds": [],
+      "fatherId": null,
+      "motherId": null,
+      "spouseIds": [
+        "anatoliy_neighbor"
+      ],
+      "mainPhoto": "photos/neighbor_raisa.jpg",
+      "gallery": []
+    }
+  ],
+  "epochs": [
+    {
+      "id": "epoch_1628",
+      "period": "1628–1629",
+      "title": "Древние корни",
+      "summary": "В писцовой книге Рязанского края 1628–1629 годов (изданной в 1904 году) в Михайловском уезде при реке Суренке к западу от Данковской большой дороги за стольником Петром Никитичем Измайловым записана «старая его отчина, что прежде была за его братьями, село Зикеево, что прежде была деревня Зикеевка».",
+      "stories": [
+        {
+          "id": "st_1628_1",
+          "title": "Происхождение названия",
+          "author": "По данным топонимического словаря",
+          "text": "Точную дату основания поселения установить невозможно — своё название деревня получила, вероятнее всего, по фамилии прежнего землевладельца."
+        }
+      ]
+    },
+    {
+      "id": "epoch_1900",
+      "period": "XIX – начало XX века",
+      "title": "Приход, школа и часовня",
+      "summary": "Зикеево входило в Малинковскую волость (тогда как соседние Свечи — в Маковскую), но принадлежало к приходу свечинской церкви. Зикеевцы и свечинцы поддерживали теснейшие отношения и часто роднились. Население росло: в 1906 году — 368 жителей (41 двор), в 1929 году — 524 жителя (89 дворов). В деревне стояла знаменитая миниатюрная часовенка (№ 16).",
+      "stories": [
+        {
+          "id": "st_1900_1",
+          "title": "Сельская школа в зимнюю пору",
+          "author": "Из архивных записей",
+          "text": "Сохранилось свидетельство о дореволюционном обучении детей: сельский учитель брал с ученика за зиму 2 рубля 50 копеек."
+        }
+      ]
+    },
+    {
+      "id": "epoch_1930",
+      "period": "1930-е годы",
+      "title": "Колхоз «Парижская коммуна»",
+      "summary": "До Великой Отечественной войны в Зикееве действовал отдельный колхоз под названием «Парижская коммуна». Хозяйство было крепким и большим: работали свинарники, телятники, собственная мельница и склад.",
+      "stories": []
+    },
+    {
+      "id": "epoch_ww2",
+      "period": "1941–1945",
+      "title": "Великая Отечественная война и оккупация",
+      "summary": "В годы Великой Отечественной войны линия фронта прошла через Михайловский район, и в Зикееве побывали немецкие войска. Военное время оставило глубокий след в памяти деревни — труд в тылу, пережитая оккупация и аэрофотосъёмка деревни 1940-х годов.",
+      "stories": [
+        {
+          "id": "st_ww2_1",
+          "title": "Оккупация и жизнь деревни в годы войны",
+          "author": "Раздел для воспоминаний старожилов",
+          "text": "Здесь собираются конкретные случаи периода пребывания немцев в Зикееве и рассказы о том, как жители трудились и помогали друг другу в военные годы. Нажмите «+ Добавить историю», чтобы записать семейное свидетельство."
+        }
+      ]
+    },
+    {
+      "id": "epoch_ussr",
+      "period": "1950–1980-е годы",
+      "title": "Советская эпоха: быт и праздники",
+      "summary": "Послевоенные десятилетия стали временем больших семейных встреч, совместного труда и деревенских праздников. Именно к этой эпохе относятся памятные групповые фотографии жителей, снимки летней улицы и часовни.",
+      "stories": [
+        {
+          "id": "st_ussr_1",
+          "title": "Как собирались семьями и отмечали праздники",
+          "author": "Семейная летопись",
+          "text": "В 1960 году у дома Львовых собрались сразу несколько семей — Королёвы, Львовы, Иудины и соседи. Раздел открыт для новых воспоминаний о деревенском быте и праздниках времён СССР."
+        }
+      ]
+    },
+    {
+      "id": "epoch_modern",
+      "period": "1990-е — наши дни",
+      "title": "Конец XX века и современность",
+      "summary": "Во второй половине XX века деревня постепенно пустела, но сохранилась благодаря близости Помозова и прямой асфальтовой дороге на Михайлов. В 2007 году здесь оставалось 18 жителей, в 2010-м — 14. Сегодня история дворов, судеб и родов бережно собирается в этом архиве.",
+      "stories": []
+    }
+  ],
+  "photos": [
+    {
+      "id": "photo_1940_aero",
+      "title": "Аэрофотосъёмка деревни Зикеево",
+      "year": 1942,
+      "yearDisplay": "1940-е годы",
+      "epochId": "epoch_ww2",
+      "houseId": "kolkhoz",
+      "src": "photos/zikeevo_1940_aero.jpg",
+      "description": "Аэрофотосъёмка люфтваффе 1940-х годов: хорошо видна планировка деревенской улицы и хозяйственные постройки.",
+      "tags": []
+    },
+    {
+      "id": "photo_1960_lvovy",
+      "title": "Зикеевцы у дома Львовых",
+      "year": 1960,
+      "yearDisplay": "1960 год",
+      "epochId": "epoch_ussr",
+      "houseId": "house_lvovy",
+      "src": "photos/zikeevo_1960_lvovy.jpg",
+      "description": "Групповой портрет жителей деревни у дома Фёдора Васильевича и Клавдии Львовых. Наведите на любого человека на снимке, чтобы увидеть имя и перейти в его карточку.",
+      "tags": [
+        {
+          "personId": "vasiliy_korolev",
+          "x": 30,
+          "y": 38,
+          "r": 5.5
+        },
+        {
+          "personId": "anatoliy_neighbor",
+          "x": 41,
+          "y": 37,
+          "r": 5.5
+        },
+        {
+          "personId": "raisa_neighbor",
+          "x": 50,
+          "y": 38,
+          "r": 5.5
+        },
+        {
+          "personId": "lyubov_iudina",
+          "x": 61,
+          "y": 38,
+          "r": 5.5
+        },
+        {
+          "personId": "boris_iudin",
+          "x": 72,
+          "y": 37,
+          "r": 5.5
+        },
+        {
+          "personId": "anna_koroleva",
+          "x": 26,
+          "y": 58,
+          "r": 5.5
+        },
+        {
+          "personId": "lyubov_koroleva",
+          "x": 36,
+          "y": 63,
+          "r": 5
+        },
+        {
+          "personId": "vladimir_iudin",
+          "x": 55,
+          "y": 66,
+          "r": 4.5
+        },
+        {
+          "personId": "fedor_lvov",
+          "x": 67,
+          "y": 59,
+          "r": 5.5
+        },
+        {
+          "personId": "klavdia_lvova",
+          "x": 77,
+          "y": 59,
+          "r": 5.5
+        }
+      ]
+    },
+    {
+      "id": "photo_1980_street",
+      "title": "Зикеево в 1980 году, слева видна часовня",
+      "year": 1980,
+      "yearDisplay": "1980 год",
+      "epochId": "epoch_ussr",
+      "houseId": "house_16",
+      "src": "photos/zikeevo_1980_street.jpg",
+      "description": "Летняя улица деревни Зикеево, слева среди зелени видна миниатюрная часовенка.",
+      "tags": []
+    },
+    {
+      "id": "photo_1991_chapel",
+      "title": "Часовня в Зикееве",
+      "year": 1991,
+      "yearDisplay": "1991 год",
+      "epochId": "epoch_modern",
+      "houseId": "house_16",
+      "src": "photos/zikeevo_1991_chapel.jpg",
+      "description": "Знаменитая миниатюрная кирпичная часовенка № 16 с куполком и крестом.",
+      "tags": []
+    },
+    {
+      "id": "photo_1993_road",
+      "title": "Зикеево в 1993 году, вид в обратную сторону",
+      "year": 1993,
+      "yearDisplay": "1993 год",
+      "epochId": "epoch_modern",
+      "houseId": null,
+      "src": "photos/zikeevo_1993_road.jpg",
+      "description": "Просёлочная дорога через деревню Зикеево, вид в обратную сторону (общий вид деревни).",
+      "tags": []
+    }
+  ],
+  "media": {},
+  "exportedAt": "2026-12-02T18:05:43.817Z"
+}
